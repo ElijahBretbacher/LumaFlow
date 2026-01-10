@@ -116,9 +116,6 @@ COLOR_INTENT_BY_SUFFIX = {
     for cfg in MAP_TYPES.values()
 }
 
-
-LOG_PATH_ABSOLUTE = "E:\\3D\\LumaFlow\\Tools\\log_main.json"
-
 TEMPLATES_ROOT = Path(__file__).resolve().parent.parent / "_template"
 
 DEFAULT_UNREAL_TEMPLATE = TEMPLATES_ROOT / "unreal" / "5.6" / "template_ue_proj"
