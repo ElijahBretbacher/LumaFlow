@@ -7,7 +7,7 @@ from pathlib import Path
 
 from PySide6 import QtWidgets
 from PySide6.QtCore import Qt
-from PySide6.QtGui import QPalette, QColor, QFont, QTextCursor
+from PySide6.QtGui import QPalette, QColor, QFont, QTextCursor, QIcon
 
 from pipeline.project_initialize import init_project
 from pipeline.rename import rename_folder
@@ -133,6 +133,11 @@ class MainWindow(QtWidgets.QMainWindow):
 
         # Active project root for this GUI session
         self.project_root: Path | None = None
+
+        # Set window icon from SVG next to this file
+        icon_path = Path(__file__).with_name("lumaflow_icon.png")
+        if icon_path.is_file():
+            self.setWindowIcon(QIcon(str(icon_path)))
 
         self.setWindowTitle("LumaFlow")
         self.resize(900, 600)
@@ -462,6 +467,10 @@ class MainWindow(QtWidgets.QMainWindow):
 def main() -> None:
     app = QtWidgets.QApplication(sys.argv)
     apply_dark_theme(app)
+
+    icon_path = Path(__file__).with_name("lumaflow_icon.png")
+    if icon_path.is_file():
+        app.setWindowIcon(QIcon(str(icon_path)))
 
     window = MainWindow()
     window.show()

@@ -1,0 +1,46 @@
+<!--?xml version="1.0" encoding="UTF-8"?-->
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Accent gradient (purple -> cyan) -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8C64FF"></stop>
+      <stop offset="100%" stop-color="#48D1FF"></stop>
+    </linearGradient>
+
+    <!-- Soft outer glow -->
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#8C64FF" stop-opacity="0.9"></stop>
+      <stop offset="100%" stop-color="#8C64FF" stop-opacity="0"></stop>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="256" height="256" rx="56" ry="56" fill="#15151B"></rect>
+
+  <!-- Subtle glow behind the L -->
+  <ellipse cx="128" cy="130" rx="96" ry="96" fill="url(#glowGrad)" opacity="0.55"></ellipse>
+
+  <!-- Inner rounded card -->
+  <rect x="52" y="44" width="152" height="168" rx="32" ry="32" fill="#1F2028"></rect>
+
+  <!-- Accent border -->
+  <rect x="56" y="48" width="144" height="160" rx="28" ry="28" fill="none" stroke="url(#accentGrad)" stroke-width="3"></rect>
+
+  <!-- Centered L letter -->
+  <path d="
+    M 90 63
+    L 114 63
+    L 114 169
+    L 166 169
+    L 166 193
+    L 90 193
+    Z" fill="url(#accentGrad)"></path>
+
+  <!-- Soft cut / highlight on the L -->
+  <path d="
+    M 114 63
+    L 166 115
+    L 166 133
+    L 114 81
+    Z" fill="#FFFFFF" opacity="0.08"></path>
+</svg>
