@@ -1,0 +1,9 @@
+# Actual Features
+- Make a template Unity project to copy. At least one in the current version
+- maybe make more unreal version projects and add them to the version list
+- Texture Color Space Management at import
+
+# MVC
+- Create a user interface for the pipeline in general
+- Create plugins/interfaces for inside programs.
+- create functions that facilitate viewer usage
